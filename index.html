@@ -1,0 +1,1745 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Peluquería y Centro de Estética Palma en L'Ametlla de Mar, Tarragona. Tratamientos faciales, corporales, manicura, pedicura y más. ⭐ 4.5/5 en Google. Reserva tu cita.">
+    <meta name="keywords" content="esteticista, peluquería, centro estética, L'Ametlla de Mar, Tarragona, tratamientos faciales, manicura, pedicura, belleza">
+    <meta name="author" content="Peluquería y Centro de Estética Palma">
+    <meta name="robots" content="index, follow">
+    
+    <meta property="og:title" content="Peluquería y Centro de Estética Palma | L'Ametlla de Mar">
+    <meta property="og:description" content="Tu centro de belleza de confianza en L'Ametlla de Mar. Tratamientos personalizados con profesionales cualificados. ⭐ 4.5/5 en Google.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:url" content="https://esteticapalma.com">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1200">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Peluquería y Centro de Estética Palma">
+    <meta name="twitter:description" content="Centro de belleza profesional en L'Ametlla de Mar. ⭐ 4.5/5 en Google.">
+    
+    <title>Peluquería y Centro de Estética Palma | L'Ametlla de Mar, Tarragona</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BeautySalon",
+        "name": "Peluquería y Centro de Estética Palma",
+        "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800",
+        "description": "Centro de estética y peluquería profesional en L'Ametlla de Mar, Tarragona. Tratamientos faciales, corporales, manicura, pedicura y servicios de belleza personalizados.",
+        "@id": "https://esteticapalma.com",
+        "url": "https://esteticapalma.com",
+        "telephone": "+34646035805",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Carrer Països Catalans, 42",
+            "addressLocality": "L'Ametlla de Mar",
+            "postalCode": "43860",
+            "addressRegion": "Tarragona",
+            "addressCountry": "ES"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 40.8833,
+            "longitude": 0.8000
+        },
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "09:30",
+                "closes": "13:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday"],
+                "opens": "15:30",
+                "closes": "19:00"
+            },
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": "Saturday",
+                "opens": "09:30",
+                "closes": "13:00"
+            }
+        ],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.5",
+            "reviewCount": "19",
+            "bestRating": "5"
+        },
+        "priceRange": "€€",
+        "paymentAccepted": "Cash, Credit Card",
+        "currenciesAccepted": "EUR"
+    }
+    </script>
+    
+    <style>
+        :root {
+            --primary-rose: #D4A5A5;
+            --primary-rose-dark: #C48B8B;
+            --primary-gold: #D4AF37;
+            --primary-gold-light: #E8C547;
+            --cream: #FDF8F5;
+            --cream-dark: #F5EDE8;
+            --text-dark: #2D2D2D;
+            --text-medium: #5A5A5A;
+            --text-light: #8A8A8A;
+            --white: #FFFFFF;
+            --shadow-soft: 0 4px 20px rgba(0,0,0,0.08);
+            --shadow-medium: 0 8px 30px rgba(0,0,0,0.12);
+            --shadow-strong: 0 15px 50px rgba(0,0,0,0.15);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --border-radius: 16px;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--cream);
+            color: var(--text-dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(20px);
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+        }
+        
+        header.scrolled {
+            background: rgba(255,255,255,0.98);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--text-dark);
+        }
+        
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-rose), var(--primary-gold));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: white;
+            box-shadow: var(--shadow-soft);
+        }
+        
+        .logo-text {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        
+        .logo-text span {
+            display: block;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.7rem;
+            font-weight: 400;
+            color: var(--text-light);
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        
+        .nav-desktop {
+            display: none;
+        }
+        
+        .nav-desktop a {
+            text-decoration: none;
+            color: var(--text-medium);
+            font-weight: 500;
+            font-size: 0.95rem;
+            padding: 10px 18px;
+            border-radius: 25px;
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .nav-desktop a:hover {
+            color: var(--primary-rose-dark);
+            background: var(--cream);
+        }
+        
+        .nav-desktop a::after {
+            content: '';
+            position: absolute;
+            bottom: 5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 2px;
+            background: var(--primary-gold);
+            transition: var(--transition);
+        }
+        
+        .nav-desktop a:hover::after {
+            width: 30px;
+        }
+        
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .btn-cita-header {
+            display: none;
+            background: linear-gradient(135deg, var(--primary-rose), var(--primary-rose-dark));
+            color: white;
+            padding: 12px 24px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.9rem;
+            transition: var(--transition);
+            box-shadow: var(--shadow-soft);
+        }
+        
+        .btn-cita-header:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .menu-toggle {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 10px;
+            z-index: 1001;
+        }
+        
+        .menu-toggle span {
+            width: 28px;
+            height: 3px;
+            background: var(--text-dark);
+            border-radius: 3px;
+            transition: var(--transition);
+        }
+        
+        .menu-toggle.active span:nth-child(1) {
+            transform: rotate(45deg) translate(6px, 6px);
+        }
+        
+        .menu-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+        
+        .menu-toggle.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(6px, -6px);
+        }
+        
+        /* Mobile Menu */
+        .nav-mobile {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(255,255,255,0.98);
+            backdrop-filter: blur(20px);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+        
+        .nav-mobile.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        .nav-mobile a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+        }
+        
+        .nav-mobile a:hover {
+            color: var(--primary-rose);
+        }
+        
+        .nav-mobile a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary-gold);
+            transition: var(--transition);
+        }
+        
+        .nav-mobile a:hover::after {
+            width: 100%;
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            padding: 120px 20px 80px;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -30%;
+            width: 80%;
+            height: 150%;
+            background: radial-gradient(ellipse, rgba(212, 165, 165, 0.15) 0%, transparent 70%);
+            animation: float 8s ease-in-out infinite;
+        }
+        
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -20%;
+            width: 60%;
+            height: 100%;
+            background: radial-gradient(ellipse, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            animation: float 10s ease-in-out infinite reverse;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(30px, -30px) rotate(5deg); }
+        }
+        
+        .hero-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 50px;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .hero-text {
+            text-align: center;
+        }
+        
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            box-shadow: var(--shadow-soft);
+            margin-bottom: 25px;
+            animation: fadeInUp 0.8s ease forwards;
+        }
+        
+        .hero-badge .stars {
+            color: var(--primary-gold);
+            font-size: 1rem;
+        }
+        
+        .hero-badge .rating {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .hero-badge .reviews {
+            color: var(--text-light);
+            font-size: 0.85rem;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            animation: fadeInUp 0.8s ease 0.2s forwards;
+            opacity: 0;
+        }
+        
+        .hero h1 span {
+            background: linear-gradient(135deg, var(--primary-rose), var(--primary-gold));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .hero-subtitle {
+            font-size: 1.1rem;
+            color: var(--text-medium);
+            margin-bottom: 15px;
+            animation: fadeInUp 0.8s ease 0.4s forwards;
+            opacity: 0;
+        }
+        
+        .hero-location {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin-bottom: 35px;
+            animation: fadeInUp 0.8s ease 0.5s forwards;
+            opacity: 0;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            justify-content: center;
+            animation: fadeInUp 0.8s ease 0.6s forwards;
+            opacity: 0;
+        }
+        
+        .btn-primary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: linear-gradient(135deg, var(--primary-rose), var(--primary-rose-dark));
+            color: white;
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            box-shadow: 0 10px 30px rgba(212, 165, 165, 0.4);
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(212, 165, 165, 0.5);
+        }
+        
+        .btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: white;
+            color: var(--text-dark);
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            box-shadow: var(--shadow-soft);
+            border: 2px solid transparent;
+        }
+        
+        .btn-secondary:hover {
+            border-color: var(--primary-rose);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .hero-image {
+            display: none;
+            position: relative;
+        }
+        
+        .hero-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            border-radius: 30px;
+            box-shadow: var(--shadow-strong);
+        }
+        
+        .hero-image::before {
+            content: '';
+            position: absolute;
+            top: -20px;
+            right: -20px;
+            width: 100%;
+            height: 100%;
+            border: 3px solid var(--primary-gold);
+            border-radius: 30px;
+            z-index: -1;
+        }
+        
+        .floating-card {
+            position: absolute;
+            background: white;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-medium);
+            animation: floatCard 4s ease-in-out infinite;
+        }
+        
+        .floating-card.card-1 {
+            bottom: 30px;
+            left: -30px;
+        }
+        
+        .floating-card.card-2 {
+            top: 50px;
+            right: -20px;
+            animation-delay: 1s;
+        }
+        
+        @keyframes floatCard {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        
+        .floating-card .icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        
+        .floating-card .number {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-rose-dark);
+        }
+        
+        .floating-card .label {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+        
+        /* Section Styles */
+        section {
+            padding: 80px 20px;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        
+        .section-tag {
+            display: inline-block;
+            background: linear-gradient(135deg, rgba(212, 165, 165, 0.2), rgba(212, 175, 55, 0.2));
+            color: var(--primary-rose-dark);
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+        
+        .section-header h2 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+        
+        .section-header p {
+            color: var(--text-medium);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        /* Services Section */
+        .services {
+            background: white;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .service-card {
+            background: var(--cream);
+            padding: 35px 25px;
+            border-radius: var(--border-radius);
+            text-align: center;
+            transition: var(--transition);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--primary-rose), var(--primary-gold));
+            transform: scaleX(0);
+            transition: var(--transition);
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .service-card:hover::before {
+            transform: scaleX(1);
+        }
+        
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-rose), var(--primary-gold));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 2.2rem;
+            transition: var(--transition);
+        }
+        
+        .service-card:hover .service-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+        
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: var(--text-dark);
+        }
+        
+        .service-card p {
+            color: var(--text-medium);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        /* About Section */
+        .about {
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+        }
+        
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+            align-items: center;
+        }
+        
+        .about-image {
+            position: relative;
+        }
+        
+        .about-image img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-medium);
+        }
+        
+        .about-image::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            right: -15px;
+            width: 60%;
+            height: 60%;
+            border: 3px solid var(--primary-gold);
+            border-radius: var(--border-radius);
+            z-index: -1;
+        }
+        
+        .experience-badge {
+            position: absolute;
+            bottom: 30px;
+            left: 30px;
+            background: white;
+            padding: 20px 25px;
+            border-radius: 15px;
+            box-shadow: var(--shadow-medium);
+            text-align: center;
+        }
+        
+        .experience-badge .number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-rose-dark);
+            line-height: 1;
+        }
+        
+        .experience-badge .text {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+        
+        .about-text h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+        
+        .about-text h2 span {
+            color: var(--primary-rose-dark);
+        }
+        
+        .about-text p {
+            color: var(--text-medium);
+            margin-bottom: 20px;
+            font-size: 1rem;
+        }
+        
+        .about-features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-top: 30px;
+        }
+        
+        .about-feature {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .about-feature .icon {
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(135deg, rgba(212, 165, 165, 0.2), rgba(212, 175, 55, 0.2));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        
+        .about-feature span {
+            font-weight: 500;
+            font-size: 0.9rem;
+            color: var(--text-dark);
+        }
+        
+        /* Stats Section */
+        .stats {
+            background: linear-gradient(135deg, var(--primary-rose), var(--primary-rose-dark));
+            padding: 60px 20px;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .stat-item {
+            color: white;
+        }
+        
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+        
+        /* Reviews Section */
+        .reviews {
+            background: white;
+        }
+        
+        .google-rating-badge {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            background: linear-gradient(135deg, var(--cream), var(--cream-dark));
+            padding: 30px;
+            border-radius: var(--border-radius);
+            margin-bottom: 40px;
+            max-width: 400px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .google-logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .google-logo img {
+            height: 30px;
+        }
+        
+        .rating-display {
+            text-align: center;
+        }
+        
+        .rating-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            line-height: 1;
+        }
+        
+        .rating-stars {
+            font-size: 1.5rem;
+            color: var(--primary-gold);
+            margin: 10px 0;
+        }
+        
+        .rating-count {
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+        
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .review-card {
+            background: var(--cream);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            position: relative;
+            transition: var(--transition);
+        }
+        
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-soft);
+        }
+        
+        .review-card::before {
+            content: '"';
+            position: absolute;
+            top: 15px;
+            left: 25px;
+            font-family: 'Playfair Display', serif;
+            font-size: 5rem;
+            color: var(--primary-rose);
+            opacity: 0.2;
+            line-height: 1;
+        }
+        
+        .review-stars {
+            color: var(--primary-gold);
+            font-size: 1rem;
+            margin-bottom: 15px;
+        }
+        
+        .review-text {
+            color: var(--text-medium);
+            font-size: 1rem;
+            margin-bottom: 20px;
+            font-style: italic;
+            position: relative;
+            z-index: 1;
+            min-height: 50px;
+        }
+        
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        
+        .review-avatar {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary-rose), var(--primary-gold));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+        
+        .review-name {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+        
+        .review-source {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+        
+        /* Contact Section */
+        .contact {
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+        }
+        
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .contact-info {
+            background: white;
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-soft);
+        }
+        
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid var(--cream-dark);
+        }
+        
+        .contact-item:last-of-type {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .contact-item .icon {
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(135deg, var(--primary-rose), var(--primary-gold));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            flex-shrink: 0;
+        }
+        
+        .contact-item-content h4 {
+            font-size: 1rem;
+            margin-bottom: 5px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+        }
+        
+        .contact-item-content p, .contact-item-content a {
+            color: var(--text-medium);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: var(--transition);
+        }
+        
+        .contact-item-content a:hover {
+            color: var(--primary-rose-dark);
+        }
+        
+        .contact-form {
+            background: white;
+            padding: 40px 30px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow-soft);
+        }
+        
+        .contact-form h3 {
+            font-size: 1.8rem;
+            margin-bottom: 25px;
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--text-dark);
+            font-size: 0.95rem;
+        }
+        
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 15px 20px;
+            border: 2px solid var(--cream-dark);
+            border-radius: 12px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+            background: var(--cream);
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-rose);
+            background: white;
+        }
+        
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .btn-submit {
+            width: 100%;
+            background: linear-gradient(135deg, var(--primary-rose), var(--primary-rose-dark));
+            color: white;
+            padding: 18px;
+            border: none;
+            border-radius: 50px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 10px 30px rgba(212, 165, 165, 0.3);
+        }
+        
+        .btn-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(212, 165, 165, 0.4);
+        }
+        
+        /* Map Section */
+        .map-container {
+            width: 100%;
+            height: 350px;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            margin-top: 40px;
+        }
+        
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--text-dark);
+            color: white;
+            padding: 60px 20px 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .footer-section h4 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            color: white;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-section h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background: var(--primary-gold);
+        }
+        
+        .footer-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+        
+        .footer-logo .logo-icon {
+            width: 45px;
+            height: 45px;
+            font-size: 1.3rem;
+        }
+        
+        .footer-logo span {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+        
+        .footer-section p {
+            color: rgba(255,255,255,0.7);
+            font-size: 0.95rem;
+            line-height: 1.7;
+        }
+        
+        .footer-hours {
+            list-style: none;
+        }
+        
+        .footer-hours li {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            font-size: 0.9rem;
+        }
+        
+        .footer-hours li:last-child {
+            border-bottom: none;
+        }
+        
+        .footer-hours .day {
+            color: rgba(255,255,255,0.7);
+        }
+        
+        .footer-hours .time {
+            color: white;
+            font-weight: 500;
+        }
+        
+        .footer-hours .closed {
+            color: var(--primary-rose);
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+        
+        .social-links a:hover {
+            background: var(--primary-rose);
+            transform: translateY(-3px);
+        }
+        
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            margin-top: 40px;
+            padding-top: 25px;
+            text-align: center;
+        }
+        
+        .footer-bottom p {
+            color: rgba(255,255,255,0.5);
+            font-size: 0.85rem;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            color: rgba(255,255,255,0.5);
+            text-decoration: none;
+            font-size: 0.85rem;
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: var(--primary-rose);
+        }
+        
+        /* WhatsApp Button */
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+            text-decoration: none;
+            box-shadow: 0 5px 25px rgba(37, 211, 102, 0.4);
+            z-index: 998;
+            transition: var(--transition);
+            animation: pulse 2s infinite;
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 35px rgba(37, 211, 102, 0.5);
+        }
+        
+        @keyframes pulse {
+            0%, 100% { box-shadow: 0 5px 25px rgba(37, 211, 102, 0.4); }
+            50% { box-shadow: 0 5px 40px rgba(37, 211, 102, 0.6); }
+        }
+        
+        .whatsapp-tooltip {
+            position: absolute;
+            right: 70px;
+            background: white;
+            padding: 10px 15px;
+            border-radius: 10px;
+            box-shadow: var(--shadow-medium);
+            font-size: 0.85rem;
+            color: var(--text-dark);
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+        
+        .whatsapp-btn:hover .whatsapp-tooltip {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        /* Tablet Styles */
+        @media (min-width: 768px) {
+            .header-content {
+                padding: 15px 40px;
+            }
+            
+            .logo-text {
+                font-size: 1.4rem;
+            }
+            
+            .hero {
+                padding: 140px 40px 100px;
+            }
+            
+            .hero h1 {
+                font-size: 3.5rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: row;
+            }
+            
+            .services-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(4, 1fr);
+            }
+            
+            .stat-number {
+                font-size: 3rem;
+            }
+            
+            .reviews-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .contact-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            .footer-content {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            section {
+                padding: 100px 40px;
+            }
+            
+            .section-header h2 {
+                font-size: 2.5rem;
+            }
+        }
+        
+        /* Desktop Styles */
+        @media (min-width: 1024px) {
+            .menu-toggle {
+                display: none;
+            }
+            
+            .nav-desktop {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+            }
+            
+            .btn-cita-header {
+                display: inline-flex;
+            }
+            
+            .hero-content {
+                grid-template-columns: 1fr 1fr;
+                gap: 80px;
+            }
+            
+            .hero-text {
+                text-align: left;
+            }
+            
+            .hero-buttons {
+                justify-content: flex-start;
+            }
+            
+            .hero-image {
+                display: block;
+            }
+            
+            .hero h1 {
+                font-size: 3.8rem;
+            }
+            
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .about-content {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .reviews-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .contact-content {
+                grid-template-columns: 1fr 1fr;
+            }
+            
+            .footer-content {
+                grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            }
+            
+            .google-rating-badge {
+                flex-direction: row;
+                max-width: 500px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="header-content">
+            <a href="#" class="logo">
+                <div class="logo-icon">✿</div>
+                <div class="logo-text">
+                    Estética Palma
+                    <span>Belleza & Bienestar</span>
+                </div>
+            </a>
+            
+            <nav class="nav-desktop">
+                <a href="#inicio">Inicio</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#opiniones">Opiniones</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="tel:+34646035805" class="btn-cita-header">📞 Reservar Cita</a>
+                <div class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="nav-mobile" id="navMobile">
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#opiniones">Opiniones</a>
+            <a href="#contacto">Contacto</a>
+            <a href="tel:+34646035805" style="color: var(--primary-rose-dark);">📞 Reservar Cita</a>
+        </nav>
+    </header>
+    
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating">4.5/5</span>
+                    <span class="reviews">· 19 reseñas en Google</span>
+                </div>
+                
+                <h1>Peluquería y Centro de <span>Estética Palma</span></h1>
+                
+                <p class="hero-subtitle">Tu refugio de belleza y bienestar en la Costa Dorada. Tratamientos personalizados con los mejores profesionales.</p>
+                
+                <p class="hero-location">
+                    📍 L'Ametlla de Mar, Tarragona
+                </p>
+                
+                <div class="hero-buttons">
+                    <a href="tel:+34646035805" class="btn-primary">
+                        📞 Reserva tu cita
+                    </a>
+                    <a href="#servicios" class="btn-secondary">
+                        Ver servicios ↓
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&h=600&fit=crop" alt="Centro de Estética Palma - Interior del salón">
+                
+                <div class="floating-card card-1">
+                    <div class="icon">💆‍♀️</div>
+                    <div class="number">+500</div>
+                    <div class="label">Clientes felices</div>
+                </div>
+                
+                <div class="floating-card card-2">
+                    <div class="icon">⭐</div>
+                    <div class="number">4.5</div>
+                    <div class="label">Valoración Google</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Nuestros Servicios</span>
+                <h2>Tratamientos de Belleza Profesionales</h2>
+                <p>Descubre nuestra amplia gama de servicios diseñados para realzar tu belleza natural y brindarte momentos de relajación.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💆‍♀️</div>
+                    <h3>Tratamientos Faciales</h3>
+                    <p>Limpiezas profundas, hidratación, antiedad y tratamientos personalizados para cada tipo de piel.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">💅</div>
+                    <h3>Manicura & Pedicura</h3>
+                    <p>Cuidado completo de manos y pies con los mejores productos. Esmaltado permanente y nail art.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">✂️</div>
+                    <h3>Peluquería</h3>
+                    <p>Corte, color, peinados y tratamientos capilares. Transforma tu look con nuestros estilistas.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🧖‍♀️</div>
+                    <h3>Depilación</h3>
+                    <p>Depilación con cera, hilo y técnicas avanzadas para una piel suave y duradera.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">💫</div>
+                    <h3>Tratamientos Corporales</h3>
+                    <p>Masajes relajantes, tratamientos reductores, exfoliaciones y envolturas corporales.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">👁️</div>
+                    <h3>Cejas & Pestañas</h3>
+                    <p>Diseño de cejas, tinte, lifting de pestañas y extensiones para una mirada perfecta.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- About Section -->
+    <section class="about" id="nosotros">
+        <div class="about-content">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&h=500&fit=crop" alt="Equipo de Estética Palma">
+                <div class="experience-badge">
+                    <div class="number">+10</div>
+                    <div class="text">Años de experiencia</div>
+                </div>
+            </div>
+            
+            <div class="about-text">
+                <span class="section-tag">Sobre Nosotros</span>
+                <h2>Belleza y Bienestar en <span>L'Ametlla de Mar</span></h2>
+                
+                <p>En <strong>Peluquería y Centro de Estética Palma</strong> nos dedicamos a cuidar de ti con pasión y profesionalidad. Ubicados en el corazón de L'Ametlla de Mar, somos tu centro de referencia para tratamientos de belleza personalizados.</p>
+                
+                <p>Nuestro equipo de profesionales cualificados utiliza productos de primera calidad y las técnicas más avanzadas para ofrecerte resultados excepcionales. Creemos que cada cliente es único, por eso adaptamos cada tratamiento a tus necesidades específicas.</p>
+                
+                <div class="about-features">
+                    <div class="about-feature">
+                        <div class="icon">✨</div>
+                        <span>Atención personalizada</span>
+                    </div>
+                    <div class="about-feature">
+                        <div class="icon">🌿</div>
+                        <span>Productos de calidad</span>
+                    </div>
+                    <div class="about-feature">
+                        <div class="icon">👩‍💼</div>
+                        <span>Profesionales expertos</span>
+                    </div>
+                    <div class="about-feature">
+                        <div class="icon">🏠</div>
+                        <span>Ambiente acogedor</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number" id="counter1">500+</div>
+                <div class="stat-label">Clientes Satisfechos</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">10+</div>
+                <div class="stat-label">Años de Experiencia</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">4.5</div>
+                <div class="stat-label">Valoración Google</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">6+</div>
+                <div class="stat-label">Servicios Profesionales</div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Reviews Section -->
+    <section class="reviews" id="opiniones">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Opiniones</span>
+                <h2>Lo Que Dicen Nuestros Clientes</h2>
+                <p>La satisfacción de nuestros clientes es nuestra mejor carta de presentación.</p>
+            </div>
+            
+            <div class="google-rating-badge">
+                <div class="google-logo">
+                    <svg height="24" viewBox="0 0 24 24" width="24">
+                        <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                        <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                        <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+                        <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+                    </svg>
+                    Google
+                </div>
+                <div class="rating-display">
+                    <div class="rating-number">4.5</div>
+                    <div class="rating-stars">★★★★★</div>
+                    <div class="rating-count">Basado en 19 reseñas</div>
+                </div>
+            </div>
+            
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Muy profesionales, atención personalizada. Sin esperas. Muy agradables."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">M</div>
+                        <div>
+                            <div class="review-name">Maria Rosa Sanchez De Ocaña</div>
+                            <div class="review-source">Google Reviews</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Excellent pedicure, clean safe environment"</p>
+                    <div class="review-author">
+                        <div class="review-avatar">D</div>
+                        <div>
+                            <div class="review-name">Dee Giles</div>
+                            <div class="review-source">Google Reviews</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Trato excelente y familiar. Muy profesionales."</p>
+                    <div class="review-author">
+                        <div class="review-avatar">L</div>
+                        <div>
+                            <div class="review-name">Laura</div>
+                            <div class="review-source">Google Reviews</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Siempre salgo muy contenta con el resultado!! Muy buen trato"</p>
+                    <div class="review-author">
+                        <div class="review-avatar">N</div>
+                        <div>
+                            <div class="review-name">Noemi "calereta"</div>
+                            <div class="review-source">Google Reviews</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">"Molt be. Molt amables"</p>
+                    <div class="review-author">
+                        <div class="review-avatar">J</div>
+                        <div>
+                            <div class="review-name">Joan Carles Borreda</div>
+                            <div class="review-source">Google Reviews</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Molt be!"</p>
+                    <div class="review-author">
+                        <div class="review-avatar">S</div>
+                        <div>
+                            <div class="review-name">Salva Pairot</div>
+                            <div class="review-source">Google Reviews</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Contacto</span>
+                <h2>Reserva Tu Cita</h2>
+                <p>Estamos aquí para atenderte. Contáctanos y te responderemos lo antes pos
